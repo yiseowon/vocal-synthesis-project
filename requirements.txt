@@ -1,0 +1,8 @@
+librosa
+mlx
+mlx-audio
+mlx-whisper
+numpy
+onnxruntime
+pyopenjtalk
+soundfile

@@ -1,0 +1,33 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Local datasets, generated artifacts, dependencies, and model weights
+inputs/
+outputs/
+work/
+data/
+models/
+vendor/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.rtf
+*.lrc
+
+# Private experiment-specific files
+DIFFSINGER_STATUS.md
+configs/diffsinger_acoustic.yaml
+configs/*_auto.yaml
+scripts/import_*_compilation.py
+scripts/prepare_*_auto.sh
+scripts/*_status.sh

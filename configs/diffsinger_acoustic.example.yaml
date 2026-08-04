@@ -1,0 +1,36 @@
+base_config:
+  - configs/acoustic.yaml
+
+dictionaries:
+  ja: /path/to/dataset/dictionary.txt
+merged_phoneme_groups:
+  - [AP, SP]
+datasets:
+  - raw_data_dir: /path/to/dataset/raw
+    speaker: voice
+    language: ja
+    test_prefixes:
+      - song_001_
+
+binary_data_dir: /path/to/dataset/binary
+binarization_args:
+  shuffle: true
+  num_workers: 0
+
+pe: parselmouth
+hnsep: world
+use_lang_id: false
+num_lang: 1
+use_spk_id: false
+num_spk: 1
+use_energy_embed: false
+use_breathiness_embed: false
+use_voicing_embed: false
+use_tension_embed: false
+
+val_with_vocoder: false
+max_batch_frames: 4000
+max_batch_size: 2
+pl_trainer_accelerator: mps
+pl_trainer_devices: 1
+pl_trainer_precision: 32-true
